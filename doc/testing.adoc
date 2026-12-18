@@ -44,6 +44,9 @@ declares {n-tests} of them:
 | A target macro, or `WEBCPP_HAS_EXCEPTIONS`, defined on the command line
   stops the build with config's message alone.
 
+| `unsupported_cxx20`
+| In {cpp}20 mode the public header reports that webcpp requires {cpp}23 or newer.
+
 | `unsupported_wasip1`, `unsupported_wasm32_unknown`, `unsupported_wasm`
 | A WebAssembly build for none of webcpp's targets stops with
   "unsupported target": wasm32-wasip1 and wasm32-unknown-unknown with

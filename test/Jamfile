@@ -34,6 +34,10 @@ webcpp.compile exceptions_off : exceptions_test.cpp
 webcpp.compile exceptions_developer_off : exceptions_test.cpp
   : <define>WEBCPP_NO_EXCEPTIONS <define>WEBCPP_TEST_CONFIG_DEVELOPER_OFF ;
 
+# Direct consumers get the same language floor when they bypass the Jamroot.
+webcpp.compile-diagnostic unsupported_cxx20 : unsupported_cxx20_test.cpp
+  : <cxxstd>20 : native ;
+
 # The target and WEBCPP_HAS_EXCEPTIONS are config.hpp's to define: any one
 # defined before it stops the build, with config.hpp's message and nothing
 # more. Without warnings as errors, so that a macro config.hpp went on to

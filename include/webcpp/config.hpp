@@ -90,7 +90,17 @@
 #endif
 
 #include <boost/config.hpp>
+#include <boost/version.hpp>
 #include <webcpp/version.hpp>
+
+// Boost.Config uses _MSVC_LANG when needed. Some compilers report draft values in C++23
+// mode, so compare against the published C++20 value.
+#if BOOST_CXX_VERSION <= 202002L
+#error "webcpp requires C++23 or newer"
+#endif
+#if BOOST_VERSION < 109300
+#error "webcpp requires Boost 1.93 or newer"
+#endif
 
 #if !defined(BOOST_NO_EXCEPTIONS) && !defined(WEBCPP_NO_EXCEPTIONS)
 /**

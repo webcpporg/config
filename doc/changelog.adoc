@@ -16,6 +16,7 @@ of every version are on webcpp's index page.
 === Unreleased
 
 // tag::unreleased[]
+* *Breaking change:* Changed the minimum requirements to {cpp}23 and Boost 1.93.
 // end::unreleased[]
 
 [#config-changelog-0-1-0]
