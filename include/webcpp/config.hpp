@@ -72,11 +72,11 @@
 // here first.
 #ifdef __wasip2__
 #define WEBCPP_TARGET_WASIP2
-#elif defined(__wasip3__)
+#elifdef __wasip3__
 #define WEBCPP_TARGET_WASIP3
-#elif defined(__EMSCRIPTEN__)
+#elifdef __EMSCRIPTEN__
 #define WEBCPP_TARGET_EMSCRIPTEN
-#elif defined(__wasm__)
+#elifdef __wasm__
 #error "unsupported target: webcpp builds for wasm32-wasip2, wasm32-wasip3, Emscripten and natively"
 #else
 /**
