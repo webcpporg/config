@@ -10,7 +10,9 @@
 config is webcpp's configuration, as
 https://www.boost.org/doc/libs/release/libs/config/[Boost.Config] is
 Boost's, one of the libraries of https://github.com/webcpporg/webcpp[webcpp].
-`<webcpp/config.hpp>` tells a program the target it is built for
+Compile in {cpp}23 mode or newer with Boost 1.93 or newer.
+`<webcpp/config.hpp>` checks both requirements, including in builds outside b2.
+It tells a program the target it is built for
 (<<config-targets>>) and whether webcpp has exceptions
 (<<config-exceptions>>), and `<webcpp/version.hpp>` webcpp's version
 (<<config-version>>).
@@ -19,7 +21,7 @@ Every webcpp library's own configuration, `<webcpp/<library>/config.hpp>`,
 includes `<webcpp/config.hpp>` first, and every public header of the library
 includes its configuration first: whatever a program includes of webcpp,
 config is read before it. `<webcpp/config.hpp>` includes
-`<boost/config.hpp>` and `<webcpp/version.hpp>`, so a program that includes
+`<boost/config.hpp>`, `<boost/version.hpp>` and `<webcpp/version.hpp>`, so a program that includes
 it has Boost.Config's macros and webcpp's version too.
 
 config is macros only, as Boost.Config is: it declares no namespace, no type

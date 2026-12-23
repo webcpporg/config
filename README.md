@@ -6,8 +6,8 @@ webcpp has exceptions, and `<webcpp/version.hpp>` webcpp's version. Every
 webcpp library's own `config.hpp` includes it first.
 
 It is one of the libraries of [webcpp](https://github.com/webcpporg/webcpp).
-It is macros only, declares no namespace, and needs Boost's headers and
-nothing to build or link. It runs natively, on wasm32-wasip2, on
+It requires C++23 and Boost 1.93 or newer. It defines only macros and
+has nothing to build or link. It runs natively, on wasm32-wasip2, on
 wasm32-wasip3 and on Emscripten.
 
 | Macro | Defined |
